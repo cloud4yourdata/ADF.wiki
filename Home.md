@@ -1,1 +1,2 @@
-Welcome to the ADF wiki!
+
+# Azure Data Factory V2 -Partycjonowanie danych
